@@ -1,0 +1,395 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    background-color:rgb(7 31 53);
+    width: 100%;
+    height: 61px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.start{
+    display: flex;
+    align-items: center;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.logo div a {
+    text-decoration: none;
+}
+.logo div a p{
+    color: white;
+    font-family: roboto;
+}
+.social_media{
+    display: flex;
+    gap: 15px;
+}
+
+.end ul{
+    display: flex;
+    gap: 30px;
+    margin-right: 20px;
+    text-decoration: none;
+    list-style: none;
+}
+
+ul.drop_dowan{
+    display: none;
+    z-index: 1;
+    position: absolute;
+    width: 100px;
+    background-color: #091d35;
+}
+
+ul.drop_dowan li{
+    display: block;
+}
+.drop_dowan li a{
+    width: 35px;
+    background-color: #091d35;
+}
+ul li:hover ul.drop_dowan{
+    display: block;
+}
+ul li a:hover{
+    background-color: #091d35;
+}
+.end a{
+    line-height: 34px;
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 300;
+    font-family: roboto;
+}
+
+.F_Section{
+    background-image: url('../Img/Main/F_Section.png');
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 652px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imag_p{
+    align-items:center;
+    color: white;
+}
+.imag_p h1{
+    font-family: roboto;
+    font-size: 70px;
+    color: white;
+}
+.imag_p p{
+    font-family: roboto;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 30px;
+    color: white;
+}
+.imag_p div {
+    margin-top: 50px;
+    text-align: center;
+}
+.imag_p div a{
+    font-family: roboto;
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+    padding:10px 30px;
+    border: 1px solid #E50E0b;
+    background-color:#E50E0b;
+}
+
+
+.SC_Section{
+    display: flex;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.SC_Section p{
+    margin: auto;
+    letter-spacing: 0.3em;
+    color: #2b2b2b;
+    font: oswald;
+    font-size: 20px;
+}
+
+
+
+.The_section{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+.right_side{
+    width: 870px;
+    position: relative;
+}
+.P_right_side{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(50, 68, 86,0.8);
+}
+.P_right_side a{
+    font-size: 50px;
+    color: white;
+    font-family: oswald;
+    text-decoration: none;
+}
+.P_right_side a:hover{
+    color:red;
+    transition: 1.2s;
+}
+.leaft_side{
+    width: 873px;
+    position: relative;
+}
+.P_leaft_side{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(249,111,108,0.8);
+}
+.P_leaft_side a{
+    font-size: 50px;
+    color: white;
+    font-family: oswald;
+    text-decoration: none;
+}
+.P_leaft_side a:hover{
+    color:red;
+    transition: 1.2s;
+}
+
+.four_section{
+    width: 100%;
+    margin-top: 80px;
+}
+.FirstP{
+    display: flex;
+    justify-content: center;
+}
+.SeoundP{
+    display: flex;
+    justify-content: center;
+}
+.four_section .FirstP p{
+    font-size: 20px;
+    font-family: oswald;
+    color:#2b2b2b;
+}
+.four_section .SeoundP p{
+    font-size: 50px;
+    font-family: oswald;
+    color:#091d35;
+}
+
+.fiv_Section{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+.F_home{
+    width: 348px;
+    background-color: #ffffff;
+}
+.homes{
+    margin-bottom: 15px;
+}
+.homes p{
+    margin-top: 5px;
+    font-family: oswald;
+}
+.homes h2{
+    margin-top: 15px;
+}
+.svg_home{
+    display: flex;
+    margin-bottom: 5px;
+    justify-content: space-between;
+}
+.p_Svg{
+    display: flex;
+    margin-bottom: 5px;
+    justify-content: space-between;
+}
+.p_Svg p{
+    font-family: oswald;
+    color: #2b2b2b;
+    font-size: 15px;
+}
+.n_Svg{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.n_Svg p{
+    font-family: oswald;
+    color: #2b2b2b;
+    font-size: 15px;
+}
+
+.six_section{
+    display: flex;
+    margin-top: 80px;
+    justify-content: center;
+}
+.six_section a{
+    font-family: roboto;
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+    padding:10px 30px;
+    border: 1px solid #E50E0b;
+    background-color:#E50E0b;
+}
+
+.nine_section {
+    width: 100%;
+    margin-top: 80px;
+}
+
+.nine_section .FirstP p{
+    font-family: oswald;
+    font-size: 20px;
+    color:#2b2b2b;
+    letter-spacing: 7px;
+}
+
+
+.slider-1 {
+    max-width: 1600px;
+    margin: 30px auto;
+    overflow: hidden;
+    border: 1px solid #f1f1f1;
+  
+  }
+  .slider-1 .slider {
+    animation: slider-1 12s infinite ease-in-out;
+    display: flex;
+  
+    /* Si on veut faire glisser vers la droite */
+    /* Il faut aussi changer l'animation(transform) en valeurs positives */
+    /* flex-direction: row-reverse; */
+  }
+  .slider-1 p {
+    background:#091d35;
+    flex-shrink: 0;
+    padding: 72px 0;
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+    color: #f1f1f1;
+  }
+  
+  
+  /* 
+     5% par transition, nombre choisi arbitrairement.
+  
+     reste divisé par nb de pauses
+     80(%) / 4 = 20(%) par pause
+  */
+  
+  @keyframes slider-1 {
+    0%,
+    20% {
+      transform: translateX(0);
+    }
+    25%,
+    45% {
+      transform: translateX(-100%);
+    }
+    50%,
+    70% {
+      transform: translateX(-200%);
+    }
+    75%,
+    95% {
+      transform: translateX(-300%);
+    }
+    100% {
+      transform: translateX(-400%);
+    }
+  } 
+
+
+.footer{
+    width: 100%;
+    height: 400px;
+    background-color:rgb(8 30 53);;
+    display: flex;
+}
+.leaft{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 50%;
+    margin-left: 15px;
+}
+.logoo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+.logoo div a{
+    text-decoration: none;
+    color: white;
+}
+.leaft div p{
+    color: white;
+    font-size: 20px;
+}
+.right{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.right div ul{
+    list-style-type: none;
+}
+
+.right div ul a{
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    font-family: roboto;
+
+}
+.right div ul li{
+    margin-bottom: 15px;
+}
+.right .P_R p{
+    color: white;
+    font-size: 20px;
+    margin-left: 300px;
+    font-family: roboto;
+}
+
